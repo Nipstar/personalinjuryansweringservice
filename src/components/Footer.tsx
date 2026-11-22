@@ -2,7 +2,7 @@ import Link from "next/link";
 import { CONTACT_EMAIL } from "@/lib/config";
 import { CATEGORY_DEFINITION } from "@/lib/plans";
 import { SITE } from "@/lib/site";
-import { calldella } from "@/lib/utm";
+import { callmaren } from "@/lib/utm";
 
 type Col = { title: string; links: { href: string; label: string }[] };
 
@@ -55,7 +55,7 @@ export const Footer = () => (
       © 2026 CALL MAREN · ALL RIGHTS RESERVED · MAREN IS MADE BY{' '}
       <a href="https://www.antekautomation.com" className="text-[var(--ink-soft)] underline decoration-[var(--rule-soft)] underline-offset-4 hover:text-[var(--ink)]">ANTEK AUTOMATION</a>{' '}
       ·{' '}
-      <a href={calldella("/", "footer", "made-by-line")} className="text-[var(--ink-soft)] underline decoration-[var(--rule-soft)] underline-offset-4 hover:text-[var(--ink)]">CALLMAREN.COM</a>
+      <a href={callmaren("/", "footer", "made-by-line")} className="text-[var(--ink-soft)] underline decoration-[var(--rule-soft)] underline-offset-4 hover:text-[var(--ink)]">CALLMAREN.COM</a>
     </div>
   </footer>
 );

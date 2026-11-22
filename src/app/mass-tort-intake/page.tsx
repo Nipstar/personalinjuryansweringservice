@@ -6,7 +6,7 @@ import { CTAButton } from '@/components/CTAButton';
 import { Prose, Table, Sources, SRC } from '@/components/Prose';
 import { pageMeta, page } from '@/data/pages';
 import { type QA } from '@/lib/schema';
-import { calldella } from '@/lib/utm';
+import { callmaren } from '@/lib/utm';
 
 // Published as a guide while Maren has no mass tort screening flow (plan gate). Switch to the
 // service template when a screening flow is live; do not claim it before then.
@@ -135,7 +135,7 @@ export default function Page() {
           single-event injury calls at night, that is where she fits: the <Link href="/">personal injury answering service</Link> page explains what she
           does, and <a href="/personal-injury-intake">personal injury intake</a> sets out the questions she asks. For the rules on what any intake
           service may and may not say to a caller, see Call Maren&apos;s{' '}
-          <a href={calldella('/compliance', C, 'compliance')}>compliance guides</a>.
+          <a href={callmaren('/compliance', C, 'compliance')}>compliance guides</a>.
         </p>
         <p>If you want to hear how Maren handles a single-event injury call, book a demo.</p>
       </Prose>

@@ -5,7 +5,7 @@ import { SITE_URL, PLAUSIBLE_DOMAIN } from "@/lib/config";
 import { graph, orgNode, websiteNode, founderNode } from "@/lib/schema";
 import { page } from "@/data/pages";
 import { JsonLd } from "@/components/JsonLd";
-import { calldella } from "@/lib/utm";
+import { callmaren } from "@/lib/utm";
 import { BookingModal } from "@/components/BookingModal";
 
 const newsreader = Newsreader({
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   },
   description: page("/").description,
   applicationName: "Call Maren",
-  authors: [{ name: "Andy Norman", url: calldella("/about/andy-norman", "sitewide", "meta-author") }],
+  authors: [{ name: "Andy Norman", url: callmaren("/about/andy-norman", "sitewide", "meta-author") }],
   creator: "Call Maren",
   publisher: "Call Maren",
   alternates: { canonical: "/" },

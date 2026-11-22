@@ -13,7 +13,7 @@ import { pageMeta, formatDate } from '@/data/pages';
 import { type QA } from '@/lib/schema';
 import { DEMO_MINUTES, formatPrice } from '@/lib/plans';
 import { ALERTS, OBJECTIONS, OVERAGE, PRICE_ANSWER, SOLO, PRACTICE, forwardText } from '@/lib/copy';
-import { calldella } from '@/lib/utm';
+import { callmaren } from '@/lib/utm';
 
 const PATH = '/pricing';
 const C = 'pricing';
@@ -146,7 +146,7 @@ export default function Page() {
           The one-to-one comparisons are on callmaren.com:{' '}
           {COMPETITORS.map((c, i) => (
             <span key={c.slug}>
-              <a href={calldella(`/compare/${c.slug}`, C, 'compare-list')}>{c.name} vs Call Maren</a>
+              <a href={callmaren(`/compare/${c.slug}`, C, 'compare-list')}>{c.name} vs Call Maren</a>
               {i < COMPETITORS.length - 1 ? ', ' : '.'}
             </span>
           ))}
@@ -171,8 +171,8 @@ export default function Page() {
       <Prose>
         <p>
           For the sum behind the price, callmaren.com has a{' '}
-          <a href={calldella('/operations/cost-per-signed-case-calculator', C, 'cost-per-case')}>cost per signed case calculator</a> and a{' '}
-          <a href={calldella('/operations/after-hours-intake-comparison', C, 'after-hours-comparison')}>comparison of after-hours intake options</a>,
+          <a href={callmaren('/operations/cost-per-signed-case-calculator', C, 'cost-per-case')}>cost per signed case calculator</a> and a{' '}
+          <a href={callmaren('/operations/after-hours-intake-comparison', C, 'after-hours-comparison')}>comparison of after-hours intake options</a>,
           including voicemail and in-house night staff.
         </p>
       </Prose>

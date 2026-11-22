@@ -11,7 +11,7 @@ import { type QA } from '@/lib/schema';
 import { CONTACT_EMAIL } from '@/lib/config';
 import { DEMO_MINUTES } from '@/lib/plans';
 import { ALERTS, OBJECTIONS } from '@/lib/copy';
-import { calldella } from '@/lib/utm';
+import { callmaren } from '@/lib/utm';
 
 const PATH = '/intake-form';
 const C = 'intake-form';
@@ -81,7 +81,7 @@ export default function Page() {
         <h2 id="form" className="scroll-mt-24">The personal injury intake form</h2>
         <p>
           Seven sections, in the order Maren asks them. Print this page or save it as a PDF from your browser. Call Maren&apos;s playbook explains{' '}
-          <a href={calldella('/intake-playbook/what-should-be-on-a-pi-intake-form', C, 'form-post')}>what should be on a PI intake form</a> and why
+          <a href={callmaren('/intake-playbook/what-should-be-on-a-pi-intake-form', C, 'form-post')}>what should be on a PI intake form</a> and why
           each question is there.
         </p>
       </Prose>

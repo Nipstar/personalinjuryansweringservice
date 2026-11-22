@@ -11,7 +11,7 @@ import { pageMeta } from '@/data/pages';
 import { type QA } from '@/lib/schema';
 import { FLAGS, DEMO_MINUTES, formatPrice } from '@/lib/plans';
 import { ALERTS, OBJECTIONS, SOLO, forwardText } from '@/lib/copy';
-import { calldella } from '@/lib/utm';
+import { callmaren } from '@/lib/utm';
 
 const PATH = '/personal-injury-intake';
 const C = 'personal-injury-intake';
@@ -163,9 +163,9 @@ export default function Page() {
           scores every caller for urgency and alerts the attorney on call by {ALERTS} when a call cannot wait. Every call becomes a dossier with a
           summary, urgency score, recording and transcript, and the morning brief is on your desk by 7am. She never gives legal advice, never quotes
           fees and never says the firm has taken the case. If a caller asks whether she is an AI, she tells them. Call Maren&apos;s{' '}
-          <a href={calldella('/personal-injury', C, 'practice-page')}>personal injury page</a> covers the flow in detail, and its playbook explains{' '}
-          <a href={calldella('/intake-playbook/how-to-write-pi-intake-script', C, 'pi-script')}>how to write a PI intake script</a> and{' '}
-          <a href={calldella('/intake-playbook/intake-red-flags-declining-cases', C, 'red-flags')}>the red flags for declining cases</a>. For what to
+          <a href={callmaren('/personal-injury', C, 'practice-page')}>personal injury page</a> covers the flow in detail, and its playbook explains{' '}
+          <a href={callmaren('/intake-playbook/how-to-write-pi-intake-script', C, 'pi-script')}>how to write a PI intake script</a> and{' '}
+          <a href={callmaren('/intake-playbook/intake-red-flags-declining-cases', C, 'red-flags')}>the red flags for declining cases</a>. For what to
           automate and what to keep with people, see <a href="/intake-automation">personal injury intake automation</a>.
         </p>
 

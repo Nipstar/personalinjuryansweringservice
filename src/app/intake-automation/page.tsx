@@ -11,7 +11,7 @@ import { pageMeta } from '@/data/pages';
 import { type QA } from '@/lib/schema';
 import { DEMO_MINUTES } from '@/lib/plans';
 import { ALERTS, GROUP, OBJECTIONS, forwardText } from '@/lib/copy';
-import { calldella } from '@/lib/utm';
+import { callmaren } from '@/lib/utm';
 
 const PATH = '/intake-automation';
 const C = 'intake-automation';
@@ -121,7 +121,7 @@ export default function Page() {
         <p>
           The questions she asks are set out on the <a href="/personal-injury-intake">personal injury intake</a> page and in the free{' '}
           <a href="/intake-form">intake form</a>. Call Maren&apos;s playbook covers the{' '}
-          <a href={calldella('/intake-playbook/law-firm-client-intake-process', C, 'intake-process')}>law firm client intake process</a> end to end.
+          <a href={callmaren('/intake-playbook/law-firm-client-intake-process', C, 'intake-process')}>law firm client intake process</a> end to end.
         </p>
 
         <h2>Is a personal injury intake AI agent the right tool?</h2>

@@ -14,7 +14,7 @@ import { ForwardBox } from '@/components/ForwardBox';
 import { pageMeta, page, formatDate } from '@/data/pages';
 import { graph, serviceNode, type QA } from '@/lib/schema';
 import { planByID, formatPrice, OVERAGE_PER_MINUTE, SETUP_FEE, DEMO_MINUTES, FLAGS, GROUP_EXTRAS } from '@/lib/plans';
-import { calldella } from '@/lib/utm';
+import { callmaren } from '@/lib/utm';
 import { SITE } from '@/lib/site';
 
 export const metadata: Metadata = pageMeta('/');
@@ -110,7 +110,7 @@ export default function Home() {
               In Clio&apos;s 2024 secret-shopper study of 500 US law firms, only 40% answered when a prospective client called, as reported by the{' '}
               <a href={SRC.obj2025.url}>Oklahoma Bar Journal (2025)</a>. An injured caller rarely waits for the office to open. They call the next firm,
               and the marketing spend that made your phone ring goes with them. Call Maren collects more figures like this in its{' '}
-              <a href={calldella('/operations/law-firm-missed-calls-data', C, 'missed-calls-data')}>law firm missed-calls data</a>.
+              <a href={callmaren('/operations/law-firm-missed-calls-data', C, 'missed-calls-data')}>law firm missed-calls data</a>.
             </p>
           </Prose>
 
@@ -134,12 +134,12 @@ export default function Home() {
               the free <a href="/intake-form">personal injury intake form</a>. For what to automate and what to keep with people, see{' '}
               <a href="/intake-automation">personal injury intake automation</a>. Firms that also take campaign cases can read the{' '}
               <a href="/mass-tort-intake">mass tort intake guide</a>. Call Maren&apos;s own{' '}
-              <a href={calldella('/personal-injury', C, 'practice-page')}>personal injury intake page</a> has the full detail.
+              <a href={callmaren('/personal-injury', C, 'practice-page')}>personal injury intake page</a> has the full detail.
             </p>
             <p>
               Criminal defense or immigration? Maren has intake built for those practices too: see Call Maren&apos;s{' '}
-              <a href={calldella('/criminal-defense', C, 'criminal-defense-line')}>criminal defense intake</a> and{' '}
-              <a href={calldella('/immigration', C, 'immigration-line')}>immigration intake</a> pages.
+              <a href={callmaren('/criminal-defense', C, 'criminal-defense-line')}>criminal defense intake</a> and{' '}
+              <a href={callmaren('/immigration', C, 'immigration-line')}>immigration intake</a> pages.
             </p>
 
             <h2>Hear Maren take a call</h2>
@@ -157,9 +157,9 @@ export default function Home() {
         <div className="px-4 md:px-8 pb-16 max-w-[820px] mx-auto w-full">
           <Prose>
             <p>
-              More on the bar rules: <a href={calldella('/compliance', C, 'faq-compliance')}>Call Maren&apos;s compliance guides</a>, including{' '}
-              <a href={calldella('/compliance/aba-formal-opinion-512-explained', C, 'faq-aba-512')}>ABA Formal Opinion 512 explained</a> and{' '}
-              <a href={calldella('/compliance/call-recording-consent-by-state', C, 'faq-recording-consent')}>call recording consent by state</a>. Full
+              More on the bar rules: <a href={callmaren('/compliance', C, 'faq-compliance')}>Call Maren&apos;s compliance guides</a>, including{' '}
+              <a href={callmaren('/compliance/aba-formal-opinion-512-explained', C, 'faq-aba-512')}>ABA Formal Opinion 512 explained</a> and{' '}
+              <a href={callmaren('/compliance/call-recording-consent-by-state', C, 'faq-recording-consent')}>call recording consent by state</a>. Full
               plan detail is on the <a href="/pricing">pricing page</a>.
             </p>
 

@@ -1,5 +1,5 @@
 import { MissedCallCalculator, type MissedCallExample } from './MissedCallCalculator';
-import { calldella } from '@/lib/utm';
+import { callmaren } from '@/lib/utm';
 
 // Example starting positions for this PI site. Labelled as examples on the page, not benchmarks.
 export const PI_EXAMPLE: MissedCallExample = { missed: 40, newShare: 50, signRate: 20, fee: 10000 };
@@ -23,7 +23,7 @@ export const MissedCallSection = ({ campaign, matter = 'injury case', example = 
       <MissedCallCalculator example={example} />
       <p className={para}>
         For the method and what to count as a missed call, see the{' '}
-        <a href={calldella('/operations/missed-call-cost-calculator', campaign, 'missed-call-calculator')} className={link}>
+        <a href={callmaren('/operations/missed-call-cost-calculator', campaign, 'missed-call-calculator')} className={link}>
           full missed-call cost calculator on callmaren.com
         </a>
         .

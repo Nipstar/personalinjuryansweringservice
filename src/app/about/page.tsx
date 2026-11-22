@@ -5,7 +5,7 @@ import { CTAButton } from '@/components/CTAButton';
 import { Prose, Table, Sources, SRC } from '@/components/Prose';
 import { pageMeta, page } from '@/data/pages';
 import { CATEGORY_DEFINITION, DEMO_MINUTES } from '@/lib/plans';
-import { calldella } from '@/lib/utm';
+import { callmaren } from '@/lib/utm';
 
 const PATH = '/about';
 const C = 'about';
@@ -35,9 +35,9 @@ export default function Page() {
 
         <h2>Who is behind it</h2>
         <p>
-          Call Maren was founded by <a href={calldella('/about/andy-norman', C, 'founder')}>Andy Norman</a> and is built by Antek Automation on the
+          Call Maren was founded by <a href={callmaren('/about/andy-norman', C, 'founder')}>Andy Norman</a> and is built by Antek Automation on the
           Retell AI voice platform. Maren is the persona on the phone: an intake specialist, not a receptionist, trained on what a personal injury
-          intake has to capture. This site and <a href={calldella('/', C, 'brand')}>callmaren.com</a> describe the same service in the same words.
+          intake has to capture. This site and <a href={callmaren('/', C, 'brand')}>callmaren.com</a> describe the same service in the same words.
         </p>
 
         <h2>Who you contract with</h2>
@@ -45,7 +45,7 @@ export default function Page() {
           Call Maren. Plans are month-to-month with no setup fee, and every plan is published on this site&apos;s{' '}
           <a href="/pricing">pricing page</a> and on callmaren.com. Call data is encrypted in transit and at rest, your firm owns every recording and
           transcript, retention is set per firm, and your callers&apos; data is never used to train AI models. The full statement is on{' '}
-          <a href={calldella('/security', C, 'security')}>callmaren.com/security</a>.
+          <a href={callmaren('/security', C, 'security')}>callmaren.com/security</a>.
         </p>
 
         <h2>What Maren does, and what she never does</h2>

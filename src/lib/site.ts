@@ -1,4 +1,4 @@
-import { calldella } from './utm';
+import { callmaren } from './utm';
 
 // Per-site settings. This is the only file that differs between feeder repos (plus the pages).
 export type NavLink = { href: string; label: string };
@@ -35,12 +35,12 @@ export const SITE = {
     {
       heading: 'Call Maren',
       links: [
-        { href: calldella('/', 'footer', 'footer-home'), label: 'callmaren.com' },
-        { href: calldella('/personal-injury', 'footer', 'footer-personal-injury'), label: 'Personal injury intake' },
-        { href: calldella('/compliance', 'footer', 'footer-compliance'), label: 'Compliance guides' },
-        { href: calldella('/intake-playbook', 'footer', 'footer-playbook'), label: 'Intake playbook' },
-        { href: calldella('/operations/law-firm-missed-calls-data', 'footer', 'footer-missed-calls-data'), label: 'Missed-calls data' },
-        { href: calldella('/security', 'footer', 'footer-security'), label: 'Security' },
+        { href: callmaren('/', 'footer', 'footer-home'), label: 'callmaren.com' },
+        { href: callmaren('/personal-injury', 'footer', 'footer-personal-injury'), label: 'Personal injury intake' },
+        { href: callmaren('/compliance', 'footer', 'footer-compliance'), label: 'Compliance guides' },
+        { href: callmaren('/intake-playbook', 'footer', 'footer-playbook'), label: 'Intake playbook' },
+        { href: callmaren('/operations/law-firm-missed-calls-data', 'footer', 'footer-missed-calls-data'), label: 'Missed-calls data' },
+        { href: callmaren('/security', 'footer', 'footer-security'), label: 'Security' },
       ],
     },
   ] as { heading: string; links: NavLink[] }[],
