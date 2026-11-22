@@ -33,9 +33,9 @@ export const SITE = {
       ],
     },
     {
-      heading: 'Call Della',
+      heading: 'Call Maren',
       links: [
-        { href: calldella('/', 'footer', 'footer-home'), label: 'calldella.com' },
+        { href: calldella('/', 'footer', 'footer-home'), label: 'callmaren.com' },
         { href: calldella('/personal-injury', 'footer', 'footer-personal-injury'), label: 'Personal injury intake' },
         { href: calldella('/compliance', 'footer', 'footer-compliance'), label: 'Compliance guides' },
         { href: calldella('/intake-playbook', 'footer', 'footer-playbook'), label: 'Intake playbook' },

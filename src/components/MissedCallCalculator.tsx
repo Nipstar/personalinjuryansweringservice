@@ -1,6 +1,6 @@
 'use client';
 
-// Copied from calldella.com's src/app/operations/calculators.tsx (missed-call part only), so all three
+// Copied from callmaren.com's src/app/operations/calculators.tsx (missed-call part only), so all three
 // sites carry the same calculator. The formula is also written out in the server HTML by MissedCallSection.
 // Sliders start on labelled example figures, not benchmarks.
 import React, { useState } from 'react';

@@ -51,13 +51,13 @@ const HERO_DOSSIER = {
   timestamp: 'SAMPLE · TUESDAY · 9:42 PM',
   callerName: 'Test Caller A',
   duration: '6M 05S',
-  agentTag: 'DELLA',
+  agentTag: 'MAREN',
   matterLine: 'RE: REAR-END COLLISION · URGENCY 4 OF 5',
   quote: 'Neck and back pain, ER visit the same night. Other driver at fault, police report filed. Other driver’s insurer named. Callback number captured.',
   actionLine: 'Sample brief with a test caller. Call back first thing: treatment started, fault clear.',
 };
 
-// Same shape as calldella.com's HomeHero: copy left, sample dossier right, one column under md.
+// Same shape as callmaren.com's HomeHero: copy left, sample dossier right, one column under md.
 export const Hero = ({
   slug,
   eyebrow = 'After-hours intake specialist',
@@ -93,7 +93,7 @@ export const Hero = ({
             </a>
           </div>
           <p className="mt-4 !text-[12px] text-[var(--ink-soft)] font-mono tracking-[0.08em] !m-0 !mt-4">
-            {trust ?? `The demo takes ${DEMO_MINUTES} minutes: a live Della call for your practice area.`}
+            {trust ?? `The demo takes ${DEMO_MINUTES} minutes: a live Maren call for your practice area.`}
           </p>
           <p className="!text-[11px] text-[var(--ink-faint)] font-mono uppercase tracking-[0.1em] !m-0 !mt-2">
             Last updated <time dateTime={entry.dateModified}>{formatDate(entry.dateModified)}</time>
@@ -116,6 +116,6 @@ export const Source = ({ src }: { src: Citation }) => (
 );
 
 // One row per problem the page has already named, five rows at most.
-export const ProblemFix = ({ rows, caption = 'How Della meets it' }: { rows: [string, string][]; caption?: string }) => (
-  <Table caption={caption} head={['If this is happening', 'What Della does']} rows={rows} />
+export const ProblemFix = ({ rows, caption = 'How Maren meets it' }: { rows: [string, string][]; caption?: string }) => (
+  <Table caption={caption} head={['If this is happening', 'What Maren does']} rows={rows} />
 );

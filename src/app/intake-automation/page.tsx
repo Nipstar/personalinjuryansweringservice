@@ -19,12 +19,12 @@ export const metadata: Metadata = pageMeta(PATH);
 
 const faq: QA[] = [
   {
-    q: 'Does Della do the follow-up?',
-    a: `Della automates the first call, the qualifying questions and the urgent-call alert. Follow-up runs where it should: in your team's morning brief and, on the ${GROUP.name} plan, in your own CRM through the dossier webhook. She does not send texts or emails to callers on your behalf, and she never chases anyone to sign.`,
+    q: 'Does Maren do the follow-up?',
+    a: `Maren automates the first call, the qualifying questions and the urgent-call alert. Follow-up runs where it should: in your team's morning brief and, on the ${GROUP.name} plan, in your own CRM through the dossier webhook. She does not send texts or emails to callers on your behalf, and she never chases anyone to sign.`,
   },
   {
     q: 'Will automating intake lose callers who want a person?',
-    a: 'It loses fewer than voicemail does. Della answers every call, speaks calmly, asks one question at a time and tells callers she is an AI if asked. The callers you lose today are the ones who reach a recording at 9pm. Listen to a live demo call and judge the conversation against your current after-hours experience.',
+    a: 'It loses fewer than voicemail does. Maren answers every call, speaks calmly, asks one question at a time and tells callers she is an AI if asked. The callers you lose today are the ones who reach a recording at 9pm. Listen to a live demo call and judge the conversation against your current after-hours experience.',
   },
   OBJECTIONS.person,
   OBJECTIONS.bar,
@@ -39,7 +39,7 @@ export default function Page() {
         slug={PATH}
         eyebrow="Personal injury intake automation"
         h1="Automate personal injury intake without losing the caller"
-        sub="Automate the first call, the qualifying and the routing. Keep the advice, the fee and the sign-up with people. Della does the first three at night."
+        sub="Automate the first call, the qualifying and the routing. Keep the advice, the fee and the sign-up with people. Maren does the first three at night."
         trust="Built for personal injury intake from the first call · Never gives legal advice · Month-to-month"
       />
 
@@ -77,7 +77,7 @@ export default function Page() {
           <li>What would stop falling through the gap between the call and the file?</li>
         </ul>
 
-        <h2>How Della meets it</h2>
+        <h2>How Maren meets it</h2>
       </Prose>
       <ProblemFix
         rows={[
@@ -99,10 +99,10 @@ export default function Page() {
         caption="Which intake steps to automate"
         head={['Step', 'Automate?', 'Who does it']}
         rows={[
-          ['Answering the first call, any hour', 'Yes', 'Della, in your firm’s name'],
-          ['Asking the qualifying questions', 'Yes', 'Della, the same questions every time'],
-          ['Scoring urgency and alerting the attorney on call', 'Yes', `Della, by ${ALERTS}`],
-          ['Filing the call: summary, recording, transcript', 'Yes', 'Della, by 7am'],
+          ['Answering the first call, any hour', 'Yes', 'Maren, in your firm’s name'],
+          ['Asking the qualifying questions', 'Yes', 'Maren, the same questions every time'],
+          ['Scoring urgency and alerting the attorney on call', 'Yes', `Maren, by ${ALERTS}`],
+          ['Filing the call: summary, recording, transcript', 'Yes', 'Maren, by 7am'],
           ['Follow-up sequences to callers', 'Yes, in your CRM', `Your system, fed by the morning brief or the ${GROUP.name} webhook`],
           ['Legal advice and case assessment', 'No', 'The attorney'],
           ['Quoting the fee and the retainer', 'No', 'The attorney'],
@@ -114,25 +114,25 @@ export default function Page() {
         <h2>How to automate personal injury intake in four steps</h2>
         <ol>
           <li>Forward your office line after hours, when nobody answers, or both. Your number does not change.</li>
-          <li>Della answers, opens with the recording disclosure for your state and takes the injury intake, one question at a time.</li>
+          <li>Maren answers, opens with the recording disclosure for your state and takes the injury intake, one question at a time.</li>
           <li>Urgent callers reach the attorney on call by {ALERTS} straight away. Everything else is in the morning brief by 7am.</li>
           <li>Your team works the brief, and your CRM runs follow-up on the dossier, by hand or through the {GROUP.name} webhook.</li>
         </ol>
         <p>
           The questions she asks are set out on the <a href="/personal-injury-intake">personal injury intake</a> page and in the free{' '}
-          <a href="/intake-form">intake form</a>. Call Della&apos;s playbook covers the{' '}
+          <a href="/intake-form">intake form</a>. Call Maren&apos;s playbook covers the{' '}
           <a href={calldella('/intake-playbook/law-firm-client-intake-process', C, 'intake-process')}>law firm client intake process</a> end to end.
         </p>
 
         <h2>Is a personal injury intake AI agent the right tool?</h2>
         <p>
           For the first call, yes, if it is built for injury intake and never advises. A general-purpose AI receptionist takes a message in more
-          words. Della asks what an experienced intake specialist asks: incident type and date, jurisdiction, injuries, treatment, fault, insurance,
+          words. Maren asks what an experienced intake specialist asks: incident type and date, jurisdiction, injuries, treatment, fault, insurance,
           prior counsel and statute-of-limitations risk. For the decisions that follow, a person is the right tool, and the table above keeps them
           there.
         </p>
 
-        <h2>Hear Della take a call</h2>
+        <h2>Hear Maren take a call</h2>
         <p>
           Book a {DEMO_MINUTES}-minute demo and we run a live injury call while you listen, then walk you through the dossier she files and where it
           lands in your workflow. Below is a sample, with a test caller.
@@ -152,7 +152,7 @@ export default function Page() {
       </div>
       <ForwardBox
         heading="Forward this to your managing partner"
-        subject="Automating after-hours injury intake: Della from Call Della"
+        subject="Automating after-hours injury intake: Maren from Call Maren"
         text={forwardText('Our after-hours injury calls go to voicemail or a message service, and the intake gets retyped by hand the next morning.')}
       />
       <Sources items={[SRC.obj2025, SRC.lmnc2019]} />

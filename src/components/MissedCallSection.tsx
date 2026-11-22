@@ -7,7 +7,7 @@ export const PI_EXAMPLE: MissedCallExample = { missed: 40, newShare: 50, signRat
 const para = 'text-[17px] text-[var(--ink)] font-serif leading-[1.65] m-0';
 const link = 'underline decoration-[var(--rule-soft)] underline-offset-4 hover:decoration-[var(--ink)]';
 
-// Mirrors calldella.com's components/sections/MissedCallSection.tsx. `matter` tunes the wording
+// Mirrors callmaren.com's components/sections/MissedCallSection.tsx. `matter` tunes the wording
 // for a practice area; the formula never changes. `campaign` is the page slug for the UTM link.
 export const MissedCallSection = ({ campaign, matter = 'injury case', example = PI_EXAMPLE }: { campaign: string; matter?: string; example?: MissedCallExample }) => (
   <section id="missed-call-cost" className="py-14">
@@ -24,7 +24,7 @@ export const MissedCallSection = ({ campaign, matter = 'injury case', example = 
       <p className={para}>
         For the method and what to count as a missed call, see the{' '}
         <a href={calldella('/operations/missed-call-cost-calculator', campaign, 'missed-call-calculator')} className={link}>
-          full missed-call cost calculator on calldella.com
+          full missed-call cost calculator on callmaren.com
         </a>
         .
       </p>

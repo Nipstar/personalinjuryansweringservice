@@ -17,7 +17,7 @@ const PATH = '/intake-form';
 const C = 'intake-form';
 export const metadata: Metadata = pageMeta(PATH);
 
-// The questions Della asks on every injury call, in the order she asks them.
+// The questions Maren asks on every injury call, in the order she asks them.
 const SECTIONS: [string, string[]][] = [
   ['Caller', ['Full name', 'Callback phone and whether texts are fine', 'Email', 'Best time to call back', 'Are you calling for yourself or for someone else, and what is the relationship?']],
   ['Incident', ['What happened, in your own words?', 'Date and time', 'Where did it happen: city, state and the kind of place (road, store, workplace, property)?', 'What kind of incident: vehicle, slip and fall, workplace, product, dog bite, other?']],
@@ -53,7 +53,7 @@ export default function Page() {
         slug={PATH}
         eyebrow="Free personal injury intake form"
         h1="Free personal injury intake form"
-        sub="The questions Della asks on every injury call, readable on this page, printable as a PDF, and available as an editable template by email."
+        sub="The questions Maren asks on every injury call, readable on this page, printable as a PDF, and available as an editable template by email."
         secondary={{ href: '#form', label: 'Read the form' }}
         trust="Written for personal injury intake · Never assesses the claim · Free to use"
       />
@@ -62,7 +62,7 @@ export default function Page() {
         <h2>What is this personal injury intake form?</h2>
         <p className="answer-block">
           A personal injury intake form is the set of questions a law firm asks an injured caller on the first call: who they are, what happened,
-          the injuries and treatment, fault, insurance, witnesses and any prior lawyer. This one is the script Della runs at night. In Clio&apos;s
+          the injuries and treatment, fault, insurance, witnesses and any prior lawyer. This one is the script Maren runs at night. In Clio&apos;s
           2024 secret-shopper study only 40% of firms answered that call.<Source src={SRC.obj2025} />
         </p>
 
@@ -80,7 +80,7 @@ export default function Page() {
 
         <h2 id="form" className="scroll-mt-24">The personal injury intake form</h2>
         <p>
-          Seven sections, in the order Della asks them. Print this page or save it as a PDF from your browser. Call Della&apos;s playbook explains{' '}
+          Seven sections, in the order Maren asks them. Print this page or save it as a PDF from your browser. Call Maren&apos;s playbook explains{' '}
           <a href={calldella('/intake-playbook/what-should-be-on-a-pi-intake-form', C, 'form-post')}>what should be on a PI intake form</a> and why
           each question is there.
         </p>
@@ -113,7 +113,7 @@ export default function Page() {
           Privacy: we use your email to send the template and, if you ask, to arrange a demo. Nothing else.
         </p>
 
-        <h2>How Della uses this form at night</h2>
+        <h2>How Maren uses this form at night</h2>
         <p>
           She answers in your firm&apos;s name, opens with a recording disclosure set for your state and asks these questions one at a time, in
           this order, adjusting to what the caller has already said. She scores every caller for urgency and alerts the attorney on call by {ALERTS}{' '}
@@ -123,7 +123,7 @@ export default function Page() {
 
         <h2>Hear the form run as a call</h2>
         <p>
-          Book a {DEMO_MINUTES}-minute demo and listen to Della take an injury call using these questions, then see the dossier she files. Below is a
+          Book a {DEMO_MINUTES}-minute demo and listen to Maren take an injury call using these questions, then see the dossier she files. Below is a
           sample, with a test caller.
         </p>
       </Prose>

@@ -31,7 +31,7 @@ const faq: QA[] = [
   },
   {
     q: 'Is there a setup fee or a contract?',
-    a: `Not with Della. Every plan is month-to-month with no setup fee, and extra minutes are ${OVERAGE} each. Of the services compared here, ${al.name} publishes no setup fees and no long-term contracts, ${posh.name} and ${smith.name} publish month-to-month terms, and ${competitor('ruby').name} does not publish its contract length. Each fact is linked above.`,
+    a: `Not with Maren. Every plan is month-to-month with no setup fee, and extra minutes are ${OVERAGE} each. Of the services compared here, ${al.name} publishes no setup fees and no long-term contracts, ${posh.name} and ${smith.name} publish month-to-month terms, and ${competitor('ruby').name} does not publish its contract length. Each fact is linked above.`,
   },
   OBJECTIONS.price,
   OBJECTIONS.already,
@@ -55,7 +55,7 @@ export default function Page() {
         h1="What a personal injury answering service costs"
         sub="Per-minute, per-call and flat pricing explained, every published price checked and dated, and a missed-call sum you do yourself before you look at any of them."
         secondary={{ href: '#published-prices', label: 'See the prices' }}
-        trust="Competitor prices from their own sites, dated · No prices from memory · Della's plans at the end, after the sum"
+        trust="Competitor prices from their own sites, dated · No prices from memory · Maren's plans at the end, after the sum"
       />
 
       <Prose>
@@ -91,7 +91,7 @@ export default function Page() {
           <li>If every after-hours injury caller arrived qualified at 7am, how many would you sign, and what is one of those worth?</li>
         </ul>
 
-        <h2>How Della meets it</h2>
+        <h2>How Maren meets it</h2>
       </Prose>
       <ProblemFix
         rows={[
@@ -110,7 +110,7 @@ export default function Page() {
         rows={[
           ['Per minute', 'A monthly plan with a minute allowance, then a per-minute rate', 'An injury intake runs several minutes, so the allowance goes fast. Check the overage rate and whether hold time counts'],
           ['Per call', 'A monthly plan with a call allowance, then a per-call rate', 'Short calls cost the same as long ones. Check what counts as a call: wrong numbers, hang-ups, existing clients'],
-          ['Flat monthly', 'One fee with minutes included and the features stated', 'Check what is included and what each extra minute costs. Della is priced this way'],
+          ['Flat monthly', 'One fee with minutes included and the features stated', 'Check what is included and what each extra minute costs. Maren is priced this way'],
         ]}
       />
 
@@ -135,18 +135,18 @@ export default function Page() {
       <Prose>
         <h2>Personal injury intake service comparison: the same ten criteria for everyone</h2>
         <p>
-          Price is one row of ten. The table scores Call Della and four services a PI firm is likely to be weighing on who answers, hours, intake
-          depth, urgent-call handling, integrations, Spanish and contract terms. Call Della wrote it and is one of the five. Every competitor fact
+          Price is one row of ten. The table scores Call Maren and four services a PI firm is likely to be weighing on who answers, hours, intake
+          depth, urgent-call handling, integrations, Spanish and contract terms. Call Maren wrote it and is one of the five. Every competitor fact
           is from that company&apos;s own site, linked and dated. On a phone the table stacks, one criterion at a time.
         </p>
       </Prose>
-      <CompareTable competitors={COMPETITORS} caption="Call Della, Smith.ai, Answering Legal, Posh and Ruby on the same ten criteria." />
+      <CompareTable competitors={COMPETITORS} caption="Call Maren, Smith.ai, Answering Legal, Posh and Ruby on the same ten criteria." />
       <Prose>
         <p>
-          The one-to-one comparisons are on calldella.com:{' '}
+          The one-to-one comparisons are on callmaren.com:{' '}
           {COMPETITORS.map((c, i) => (
             <span key={c.slug}>
-              <a href={calldella(`/compare/${c.slug}`, C, 'compare-list')}>{c.name} vs Call Della</a>
+              <a href={calldella(`/compare/${c.slug}`, C, 'compare-list')}>{c.name} vs Call Maren</a>
               {i < COMPETITORS.length - 1 ? ', ' : '.'}
             </span>
           ))}
@@ -164,13 +164,13 @@ export default function Page() {
       <FAQ items={faq} eyebrow="Objections, answered" heading="Questions about price" />
 
       <Prose>
-        <h2>What does Della cost?</h2>
+        <h2>What does Maren cost?</h2>
         <p>{PRICE_ANSWER}</p>
       </Prose>
       <WhatYouGet />
       <Prose>
         <p>
-          For the sum behind the price, calldella.com has a{' '}
+          For the sum behind the price, callmaren.com has a{' '}
           <a href={calldella('/operations/cost-per-signed-case-calculator', C, 'cost-per-case')}>cost per signed case calculator</a> and a{' '}
           <a href={calldella('/operations/after-hours-intake-comparison', C, 'after-hours-comparison')}>comparison of after-hours intake options</a>,
           including voicemail and in-house night staff.
@@ -181,7 +181,7 @@ export default function Page() {
       </div>
       <ForwardBox
         heading="Forward this to your managing partner"
-        subject="After-hours injury calls, priced: Della from Call Della"
+        subject="After-hours injury calls, priced: Maren from Call Maren"
         text={forwardText(`Our after-hours injury calls go to voicemail or a per-minute message service, and I have priced the options: ${formatPrice(SOLO)} or ${formatPrice(PRACTICE)} a month flat is the one to look at.`)}
       />
       <Sources items={[SRC.obj2025, SRC.lmnc2019]} />

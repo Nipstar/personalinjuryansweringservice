@@ -31,7 +31,7 @@ const HUBS = ['/guides'];
 // Child pages of a hub, from the manifest plus the state and case-type data.
 const hubChildren = (path: string) => {
   if (!HUBS.includes(path)) return [];
-  return PAGES.filter((p) => p.path.startsWith(`${path}/`)).map((p) => ({ name: p.title.replace(/ \| Call Della$/, ''), path: p.path }));
+  return PAGES.filter((p) => p.path.startsWith(`${path}/`)).map((p) => ({ name: p.title.replace(/ \| Call Maren$/, ''), path: p.path }));
 };
 
 export const ArticleLayout = ({
@@ -88,7 +88,7 @@ export const ArticleLayout = ({
           <div className="flex flex-wrap gap-4 items-center border-y border-[var(--rule-soft)] py-3 mb-10 text-[11px] font-mono text-[var(--ink-soft)] uppercase tracking-[0.1em]">
             <span>
               {author === 'Andy Norman' ? (
-                <>BY <a href={calldella('/about/andy-norman', (slug ?? '/').slice(1) || 'home', 'byline')} className="no-underline hover:underline">{author}</a>, FOUNDER, CALL DELLA</>
+                <>BY <a href={calldella('/about/andy-norman', (slug ?? '/').slice(1) || 'home', 'byline')} className="no-underline hover:underline">{author}</a>, FOUNDER, CALL MAREN</>
               ) : (
                 <>BY {author}</>
               )}

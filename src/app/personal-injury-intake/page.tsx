@@ -20,21 +20,21 @@ export const metadata: Metadata = pageMeta(PATH);
 const faq: QA[] = [
   {
     q: 'What does a personal injury intake specialist do?',
-    a: 'A personal injury intake specialist answers new-case calls, asks a set list of questions, records the answers, flags urgent matters and passes each file to an attorney. A good specialist is calm with distressed callers and never gives legal advice or promises the firm will take the case. Della does this job after hours.',
+    a: 'A personal injury intake specialist answers new-case calls, asks a set list of questions, records the answers, flags urgent matters and passes each file to an attorney. A good specialist is calm with distressed callers and never gives legal advice or promises the firm will take the case. Maren does this job after hours.',
   },
   {
     q: 'How long should a personal injury intake call take?',
     a: 'Long enough to capture the facts an attorney needs to judge the case, and no longer. Callers are often in pain or shaken, so the questions should come one at a time and in a sensible order. A clear incident date, injuries, treatment, fault and insurance matter more than a fixed number of minutes.',
   },
   {
-    q: 'Does Della replace our daytime intake team?',
-    a: 'No. Della covers the hours your intake team is not there: nights, weekends and holidays. She hands the team a sorted morning, with every overnight call filed as a dossier and the urgent ones already flagged, so they spend the first hour on the strongest cases instead of returning voicemails.',
+    q: 'Does Maren replace our daytime intake team?',
+    a: 'No. Maren covers the hours your intake team is not there: nights, weekends and holidays. She hands the team a sorted morning, with every overnight call filed as a dossier and the urgent ones already flagged, so they spend the first hour on the strongest cases instead of returning voicemails.',
   },
   {
-    q: 'Can Della take personal injury intake in Spanish?',
+    q: 'Can Maren take personal injury intake in Spanish?',
     a: FLAGS.spanishPI
-      ? 'Yes. Della can take personal injury intake in Spanish as well as English, and the dossier reaches the firm in English with the full transcript attached for the attorney to review.'
-      : 'Not yet. Della takes personal injury intake in English today. Spanish-language intake is live on Call Della’s immigration flow only. If a large share of your injury callers speak Spanish, raise it in the demo so we can tell you where that work stands.',
+      ? 'Yes. Maren can take personal injury intake in Spanish as well as English, and the dossier reaches the firm in English with the full transcript attached for the attorney to review.'
+      : 'Not yet. Maren takes personal injury intake in English today. Spanish-language intake is live on Call Maren’s immigration flow only. If a large share of your injury callers speak Spanish, raise it in the demo so we can tell you where that work stands.',
   },
   OBJECTIONS.person,
   OBJECTIONS.bar,
@@ -48,7 +48,7 @@ export default function Page() {
         slug={PATH}
         eyebrow="Personal injury intake"
         h1="Personal injury intake that doesn't stop at 6pm"
-        sub="The injured caller rings the evening it happens. Della takes the full intake at night and leaves a screened case on your desk by dawn, not a name and a number."
+        sub="The injured caller rings the evening it happens. Maren takes the full intake at night and leaves a screened case on your desk by dawn, not a name and a number."
         trust="Built for personal injury intake from the first call · Never gives legal advice · Month-to-month"
       />
 
@@ -87,7 +87,7 @@ export default function Page() {
           <li>Who on your team gets their evenings back?</li>
         </ul>
 
-        <h2>How Della meets it</h2>
+        <h2>How Maren meets it</h2>
       </Prose>
       <ProblemFix
         rows={[
@@ -127,15 +127,15 @@ export default function Page() {
         <h2>Should you hire a night personal injury intake specialist?</h2>
         <p>
           Hiring a night personal injury intake specialist works if you have the volume to keep one busy and the management time to train, schedule and
-          cover them. A trained person can handle the hardest calls, adapt to anything and, under attorney supervision, take on tasks Della does not do.
+          cover them. A trained person can handle the hardest calls, adapt to anything and, under attorney supervision, take on tasks Maren does not do.
           The costs are payroll and benefits for unsociable hours, plus cover for sickness, holidays and turnover, because the night shift is the hardest
-          seat to keep filled. Della suits the opposite case: a firm whose night calls are steady but too few, or too spread out, for a full shift. Many
-          firms end up with both: people in the day, Della at night.
+          seat to keep filled. Maren suits the opposite case: a firm whose night calls are steady but too few, or too spread out, for a full shift. Many
+          firms end up with both: people in the day, Maren at night.
         </p>
       </Prose>
       <Table
-        caption="Della compared with a night intake hire"
-        head={['', 'Night intake specialist', 'Della']}
+        caption="Maren compared with a night intake hire"
+        head={['', 'Night intake specialist', 'Maren']}
         rows={[
           ['Hours', 'The shifts you staff and cover', 'Every night, weekend and holiday'],
           ['Cost basis', 'Payroll, benefits, cover and training', `Monthly plan from ${formatPrice(SOLO)}, month-to-month`],
@@ -156,20 +156,20 @@ export default function Page() {
           urgent calls escalated, and to whom? The <a href="/pricing">pricing page</a> compares how the main services charge.
         </p>
 
-        <h2>How does Della run personal injury intake at night?</h2>
+        <h2>How does Maren run personal injury intake at night?</h2>
         <p>
           By answering in your firm&apos;s name, opening with a recording disclosure set for your state and asking one question at a time. She covers
           the incident, injuries, treatment, fault, police report, insurance, witnesses and any prior lawyer, then confirms the callback details. She
           scores every caller for urgency and alerts the attorney on call by {ALERTS} when a call cannot wait. Every call becomes a dossier with a
           summary, urgency score, recording and transcript, and the morning brief is on your desk by 7am. She never gives legal advice, never quotes
-          fees and never says the firm has taken the case. If a caller asks whether she is an AI, she tells them. Call Della&apos;s{' '}
+          fees and never says the firm has taken the case. If a caller asks whether she is an AI, she tells them. Call Maren&apos;s{' '}
           <a href={calldella('/personal-injury', C, 'practice-page')}>personal injury page</a> covers the flow in detail, and its playbook explains{' '}
           <a href={calldella('/intake-playbook/how-to-write-pi-intake-script', C, 'pi-script')}>how to write a PI intake script</a> and{' '}
           <a href={calldella('/intake-playbook/intake-red-flags-declining-cases', C, 'red-flags')}>the red flags for declining cases</a>. For what to
           automate and what to keep with people, see <a href="/intake-automation">personal injury intake automation</a>.
         </p>
 
-        <h2>Hear Della take a call</h2>
+        <h2>Hear Maren take a call</h2>
         <p>
           Book a {DEMO_MINUTES}-minute demo and we run a live call while you listen: a caller hurt on the drive home, and every question she asks.
           Then we walk you through the dossier she files. Below is a sample, with a test caller.
@@ -189,7 +189,7 @@ export default function Page() {
       </div>
       <ForwardBox
         heading="Forward this to your managing partner"
-        subject="After-hours injury intake: Della from Call Della"
+        subject="After-hours injury intake: Maren from Call Maren"
         text={forwardText('Our after-hours injury calls go to voicemail or a message service, and every callback starts the intake from nothing.')}
       />
       <Sources items={[SRC.obj2025, SRC.lmnc2019]} />

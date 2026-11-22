@@ -1,4 +1,4 @@
-// Shared building blocks for the content pages (from calldella.com's intake-playbook/_ui.tsx).
+// Shared building blocks for the content pages (from callmaren.com's intake-playbook/_ui.tsx).
 import React from 'react';
 import { CTAButton } from '@/components/CTAButton';
 import { DEMO_MINUTES } from '@/lib/plans';
@@ -53,7 +53,7 @@ export const DemoCTA = ({ children }: { children: React.ReactNode }) => (
   <aside className="my-14 border-[1.5px] border-[var(--rule)] bg-[var(--paper-edge)] p-6 md:p-8">
     <p className="font-serif text-[17px] leading-[1.6] text-[var(--ink)] mb-5">{children}</p>
     <p className="font-mono text-[11px] uppercase tracking-[0.1em] text-[var(--ink-soft)] mb-5">
-      {DEMO_MINUTES} minutes · a live Della call for your practice area
+      {DEMO_MINUTES} minutes · a live Maren call for your practice area
     </p>
     <CTAButton primary>Book a demo</CTAButton>
   </aside>

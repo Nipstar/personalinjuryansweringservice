@@ -12,20 +12,20 @@ export default function PrivacyPage() {
       title="Privacy Policy"
       slug="/privacy"
       breadcrumbs={[{ name: 'Privacy Policy', href: '/privacy' }]}
-      author="Call Della Legal"
+      author="Call Maren Legal"
       date="1 MAY 2026"
       datePublished="2026-05-01"
       dateModified="2026-10-25"
       tldr={
         <>
-          <p className="mb-2">This website, personalinjuryansweringservice.com, is run by Call Della, the provider of the Della intake service. Your data is yours. We do not sell your leads, and we do not use your confidential caller audio or transcripts to train public AI models.</p>
+          <p className="mb-2">This website, personalinjuryansweringservice.com, is run by Call Maren, the provider of the Maren intake service. Your data is yours. We do not sell your leads, and we do not use your confidential caller audio or transcripts to train public AI models.</p>
           <p className="m-0">This policy outlines exactly how we collect, process, and secure the highly sensitive data flowing through our platform.</p>
         </>
       }
     >
       <h2>1. Who We Are</h2>
       <p>
-        personalinjuryansweringservice.com is published by Call Della. Call Della provides the Della after-hours intake service described on this site, and it is built by Antek Automation. Questions about this policy go to hello@calldella.com.
+        personalinjuryansweringservice.com is published by Call Maren. Call Maren provides the Maren after-hours intake service described on this site, and it is built by Antek Automation. Questions about this policy go to hello@callmaren.com.
       </p>
       <h3>Visitors to this website</h3>
       <p>
@@ -34,7 +34,7 @@ export default function PrivacyPage() {
 
       <h2>2. Information We Collect Through the Service</h2>
       <p>
-        Call Della collects information in two primary categories:
+        Call Maren collects information in two primary categories:
       </p>
       <h3>A. Customer Information</h3>
       <p>
@@ -42,7 +42,7 @@ export default function PrivacyPage() {
       </p>
       <h3>B. Caller Information</h3>
       <p>
-        Information provided by prospective clients who speak with Della on behalf of our Customers. This includes:
+        Information provided by prospective clients who speak with Maren on behalf of our Customers. This includes:
       </p>
       <ul>
         <li>Audio recordings of the intake call.</li>
@@ -53,7 +53,7 @@ export default function PrivacyPage() {
 
       <h2>3. How We Use the Information</h2>
       <p>
-        Call Della operates strictly as a data processor for the Caller Information. We use this data <strong>exclusively</strong> to:
+        Call Maren operates strictly as a data processor for the Caller Information. We use this data <strong>exclusively</strong> to:
       </p>
       <ul>
         <li>Facilitate the conversational intake.</li>
@@ -63,7 +63,7 @@ export default function PrivacyPage() {
 
       <h2>4. No Model Training on Caller Data</h2>
       <p>
-        We recognize the absolute necessity of attorney-client privilege. <strong>Call Della strictly prohibits the use of Caller Information (audio, transcripts, or summaries) to train public Foundational LLMs.</strong> We use our voice and language model providers, including the Retell AI voice platform, only to run each call and produce the dossier.
+        We recognize the absolute necessity of attorney-client privilege. <strong>Call Maren strictly prohibits the use of Caller Information (audio, transcripts, or summaries) to train public Foundational LLMs.</strong> We use our voice and language model providers, including the Retell AI voice platform, only to run each call and produce the dossier.
       </p>
 
       <h2>5. Data Sharing and Disclosure</h2>
@@ -82,7 +82,7 @@ export default function PrivacyPage() {
 
       <h2>7. Data Deletion Requests</h2>
       <p>
-        Because Call Della acts as a data processor on behalf of the law firm, any requests from callers to delete their data must be directed to the respective law firm. We provide our Customers with the tooling necessary to permanently expunge records from our infrastructure upon request.
+        Because Call Maren acts as a data processor on behalf of the law firm, any requests from callers to delete their data must be directed to the respective law firm. We provide our Customers with the tooling necessary to permanently expunge records from our infrastructure upon request.
       </p>
     </ArticleLayout>
   );

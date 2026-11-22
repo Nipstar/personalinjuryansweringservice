@@ -8,7 +8,7 @@ import { pageMeta, page } from '@/data/pages';
 import { type QA } from '@/lib/schema';
 import { calldella } from '@/lib/utm';
 
-// Published as a guide while Della has no mass tort screening flow (plan gate). Switch to the
+// Published as a guide while Maren has no mass tort screening flow (plan gate). Switch to the
 // service template when a screening flow is live; do not claim it before then.
 const PATH = '/mass-tort-intake';
 const C = 'mass-tort-intake';
@@ -28,8 +28,8 @@ const faq: QA[] = [
     a: 'Because they are driven by advertising. A television, radio or digital campaign for a drug, device or exposure produces calls in waves that follow the media schedule, often outside office hours. A firm that screens by hand cannot staff for the peak, so the overflow goes to voicemail or to a call center.',
   },
   {
-    q: 'Does Della screen mass tort callers?',
-    a: 'Not today. Della is built for personal injury and accident calls: she takes the facts of one incident, scores urgency and files a dossier. She is not built to screen callers against campaign criteria. If your firm also takes single-event injury calls at night, that is where she fits. This page will change when a screening flow is live.',
+    q: 'Does Maren screen mass tort callers?',
+    a: 'Not today. Maren is built for personal injury and accident calls: she takes the facts of one incident, scores urgency and files a dossier. She is not built to screen callers against campaign criteria. If your firm also takes single-event injury calls at night, that is where she fits. This page will change when a screening flow is live.',
   },
   {
     q: 'What should a mass tort intake vendor be able to show you?',
@@ -128,16 +128,16 @@ export default function Page() {
           <li>How is the data stored, for how long, and who owns it?</li>
         </ul>
 
-        <h2>Where Della fits today</h2>
+        <h2>Where Maren fits today</h2>
         <p>
-          Della is built for personal injury and accident calls: she takes the facts of one incident, scores urgency and files a dossier by dawn. She
+          Maren is built for personal injury and accident calls: she takes the facts of one incident, scores urgency and files a dossier by dawn. She
           is not built to screen callers against campaign criteria, and this page will say so until a screening flow is live. If your firm also takes
           single-event injury calls at night, that is where she fits: the <Link href="/">personal injury answering service</Link> page explains what she
           does, and <a href="/personal-injury-intake">personal injury intake</a> sets out the questions she asks. For the rules on what any intake
-          service may and may not say to a caller, see Call Della&apos;s{' '}
+          service may and may not say to a caller, see Call Maren&apos;s{' '}
           <a href={calldella('/compliance', C, 'compliance')}>compliance guides</a>.
         </p>
-        <p>If you want to hear how Della handles a single-event injury call, book a demo.</p>
+        <p>If you want to hear how Maren handles a single-event injury call, book a demo.</p>
       </Prose>
       <CTAButton primary>Book a demo</CTAButton>
 

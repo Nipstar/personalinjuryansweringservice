@@ -3,7 +3,7 @@ import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 import { PaperTexture } from '@/components/PaperTexture';
 
-export const metadata: Metadata = { title: { absolute: 'Page not found | Call Della' }, robots: { index: false } };
+export const metadata: Metadata = { title: { absolute: 'Page not found | Call Maren' }, robots: { index: false } };
 
 export default function NotFound() {
   return (

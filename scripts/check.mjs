@@ -51,10 +51,10 @@ for (const f of files(OUT)) {
 
   if (!isHtml) continue;
 
-  for (const m of raw.matchAll(/href="(https?:\/\/(?:www\.)?calldella\.com[^"]*)"/g)) {
+  for (const m of raw.matchAll(/href="(https?:\/\/(?:www\.)?callmaren\.com[^"]*)"/g)) {
     const u = new URL(decode(m[1]));
     const missing = UTM.filter((k) => !u.searchParams.get(k));
-    if (missing.length) fail(f, `calldella.com link without ${missing.join(', ')}: ${m[1]}`);
+    if (missing.length) fail(f, `callmaren.com link without ${missing.join(', ')}: ${m[1]}`);
   }
 
   const desc = raw.match(/<meta name="description" content="([^"]*)"/);
