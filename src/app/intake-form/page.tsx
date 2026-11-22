@@ -31,7 +31,7 @@ const SECTIONS: [string, string[]][] = [
 const faq: QA[] = [
   {
     q: 'Is this personal injury intake form free to use?',
-    a: 'Yes. Read it, print it or save it as a PDF from your browser, and use it in your own intake. The editable template is the same questions in a document you can change. Email us for it, or use the form on this page when it is live. Nothing here is legal advice, and the form never assesses a claim.',
+    a: 'Yes. Read it, print it or save it as a PDF from your browser, and use it in your own intake. The editable template is the same questions in a Word document you can change: leave your name, email and firm in the form on this page and download it straight away. Nothing here is legal advice, and the form never assesses a claim.',
   },
   {
     q: 'What should a personal injury intake form leave out?',
@@ -53,7 +53,7 @@ export default function Page() {
         slug={PATH}
         eyebrow="Free personal injury intake form"
         h1="Free personal injury intake form"
-        sub="The questions Maren asks on every injury call, readable on this page, printable as a PDF, and available as an editable template by email."
+        sub="The questions Maren asks on every injury call, readable on this page, printable as a PDF, and free to download as an editable Word template."
         secondary={{ href: '#form', label: 'Read the form' }}
         trust="Written for personal injury intake · Never assesses the claim · Free to use"
       />
@@ -101,16 +101,21 @@ export default function Page() {
       <Prose>
         <h2>Get the editable personal injury intake form template</h2>
         <p>
-          Leave your name, work email and firm and we will send the template as a document you can change. If you would rather email,{' '}
-          <a href={`mailto:${CONTACT_EMAIL}?subject=PI%20intake%20form%20template`}>{CONTACT_EMAIL}</a> works too.
+          Leave your name, work email and firm and download the template straight away, as a Word document you can change. Questions about it?{' '}
+          <a href={`mailto:${CONTACT_EMAIL}?subject=PI%20intake%20form%20template`}>{CONTACT_EMAIL}</a> reaches us.
         </p>
       </Prose>
       <div id="template" className="scroll-mt-24">
-        <ContactForm intent="pi-intake-form-template" compact submitLabel="Send me the template" />
+        <ContactForm
+          intent="pi-intake-form-template"
+          compact
+          submitLabel="Get the template"
+          download={{ href: '/personal-injury-intake-form-template.docx', label: 'Download the template (.docx)' }}
+        />
       </div>
       <Prose>
         <p className="font-mono text-[11px] uppercase tracking-[0.1em] text-[var(--ink-soft)] mt-4">
-          Privacy: we use your email to send the template and, if you ask, to arrange a demo. Nothing else.
+          Privacy: we use your email to follow up about the template and, if you ask, to arrange a demo. Nothing else.
         </p>
 
         <h2>How Maren uses this form at night</h2>

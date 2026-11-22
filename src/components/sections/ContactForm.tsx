@@ -8,15 +8,18 @@ const TURNSTILE_SRC = 'https://challenges.cloudflare.com/turnstile/v0/api.js';
 type Status = 'idle' | 'submitting' | 'success' | 'error';
 
 // `compact` keeps name, email and firm only (the PI template request). `intent` tags the
-// payload so n8n can route it; the full form sends 'contact'.
+// payload so n8n can route it; the full form sends 'contact'. `download` turns the form into a
+// gated download: the lead still goes to n8n, and the success state hands over the file straight away.
 export const ContactForm = ({
   intent = 'contact',
   compact = false,
   submitLabel = 'Send message',
+  download,
 }: {
   intent?: string;
   compact?: boolean;
   submitLabel?: string;
+  download?: { href: string; label: string };
 }) => {
   const [status, setStatus] = useState<Status>('idle');
   const [errorMsg, setErrorMsg] = useState<string>('');
@@ -75,10 +78,38 @@ export const ContactForm = ({
       setStatus('success');
       form.reset();
     } catch (err) {
+      if (download) {
+        setStatus('success');
+        return;
+      }
       setStatus('error');
       setErrorMsg(err instanceof Error ? err.message : 'Submission failed');
     }
   };
+
+  if (status === 'success' && download) {
+    return (
+      <div className="bg-[var(--paper)] border-[1.5px] border-[var(--rule)] p-[28px_32px] shadow-[6px_6px_0_var(--rule)] relative">
+        <div className="absolute top-[-1px] left-[22px] bg-[var(--stamp-green-soft,var(--paper-edge))] border-[1.5px] border-[var(--stamp-green)] border-b-0 px-3 py-[3px] text-[10px] font-bold text-[var(--stamp-green)] tracking-[0.16em] font-mono uppercase -translate-y-full">
+          READY TO DOWNLOAD
+        </div>
+        <p className="text-[18px] text-[var(--ink)] font-serif leading-[1.55] mt-0 mb-5">
+          Your template is ready. It opens in Word or Google Docs, and you can change any of it.
+        </p>
+        <a
+          href={download.href}
+          download
+          className="inline-flex items-center justify-center gap-2 w-full px-6 py-4 bg-[var(--ink)] text-[var(--paper)] font-mono text-[13px] font-bold uppercase tracking-[0.16em] no-underline hover:shadow-[4px_4px_0_var(--stamp-red)] transition-shadow"
+        >
+          {download.label} <span aria-hidden="true">↓</span>
+        </a>
+        <p className="text-[14px] text-[var(--ink-soft)] font-serif leading-[1.55] mt-5 mb-0">
+          Questions about the form, or want to hear Maren take an injury call? Email{' '}
+          <a href={`mailto:${CONTACT_EMAIL}`} className="underline">{CONTACT_EMAIL}</a>.
+        </p>
+      </div>
+    );
+  }
 
   if (status === 'success') {
     return (
