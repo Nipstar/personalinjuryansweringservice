@@ -44,13 +44,13 @@ export const metadata: Metadata = {
     siteName: "Call Maren",
     title: page("/").title,
     description: page("/").description,
-    images: [{ url: "/og-default.png", width: 1200, height: 630, alt: "Personal injury answering service, by Call Maren" }],
+    images: [{ url: "/og-default.webp", width: 1200, height: 630, alt: "Personal injury answering service, by Call Maren" }],
   },
   twitter: {
     card: "summary_large_image",
     title: page("/").title,
     description: page("/").description,
-    images: ["/og-default.png"],
+    images: ["/og-default.webp"],
   },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
   // Set these in Vercel once Search Console / Bing Webmaster Tools give you the codes.
