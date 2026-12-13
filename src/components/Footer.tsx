@@ -52,10 +52,13 @@ export const Footer = () => (
       ))}
     </div>
     <div className="max-w-[1180px] mx-auto mt-10 pt-5 border-t border-[var(--rule-soft)] text-center text-[10px] text-[var(--ink-soft)] font-mono tracking-[0.18em]">
-      © 2026 CALL MAREN · ALL RIGHTS RESERVED · MAREN IS MADE BY{' '}
-      <a href="https://www.antekautomation.com" className="text-[var(--ink-soft)] underline decoration-[var(--rule-soft)] underline-offset-4 hover:text-[var(--ink)]">ANTEK AUTOMATION</a>{' '}
-      ·{' '}
-      <a href={callmaren("/", "footer", "made-by-line")} className="text-[var(--ink-soft)] underline decoration-[var(--rule-soft)] underline-offset-4 hover:text-[var(--ink)]">CALLMAREN.COM</a>
+      © 2026 CALL MAREN · ALL RIGHTS RESERVED
+      <div className="mt-2 normal-case tracking-normal text-[11px]">
+        Call Maren is built and run by{' '}
+        <a href="https://www.antekautomation.com" className="text-[var(--ink-soft)] underline decoration-[var(--rule-soft)] underline-offset-4 hover:text-[var(--ink)]">Antek Automation</a>
+        {' · '}
+        <a href={callmaren("/", "footer", "made-by-line")} className="text-[var(--ink-soft)] underline decoration-[var(--rule-soft)] underline-offset-4 hover:text-[var(--ink)]">callmaren.com</a>
+      </div>
     </div>
   </footer>
 );

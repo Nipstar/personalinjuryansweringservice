@@ -39,7 +39,7 @@ export const orgNode = (): Node => ({
   image: `${CALLMAREN_URL}/og-default.webp`,
   description: CATEGORY_DEFINITION,
   foundingDate: '2026',
-  founder: { '@id': FOUNDER_ID },
+  founder: { '@type': 'Person', '@id': FOUNDER_ID, name: 'Andy Norman' },
   // Call Maren has no profiles of its own yet; entity trust comes via the parent brand.
   parentOrganization: ANTEK,
   contactPoint: {

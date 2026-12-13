@@ -32,7 +32,7 @@ ${section('Compare', ['compare'])}
 - Maren never gives legal advice, never quotes fees, never implies representation has begun, and tells callers she is an AI if asked
 - Spanish: immigration intake only today
 - Integrations: a CRM webhook on the Group plan. No native practice-management integrations yet
-- Built by Antek Automation (https://www.antekautomation.com). Founder: Andy Norman. Runs on Retell AI's voice platform
+- Call Maren is built and run by Antek Automation (https://www.antekautomation.com), an AI automation agency founded by Andy Norman and based in Andover, UK. Runs on Retell AI's voice platform
 
 ## Contact
 - Book a ${DEMO_MINUTES}-minute demo: ${CALLMAREN_URL}/contact

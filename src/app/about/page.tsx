@@ -35,6 +35,10 @@ export default function Page() {
 
         <h2>Who is behind it</h2>
         <p>
+          Call Maren is built and run by <a href="https://www.antekautomation.com">Antek Automation</a>, an AI automation agency founded by Andy Norman and
+          based in Andover, UK.
+        </p>
+        <p>
           Call Maren was founded by <a href={callmaren('/about/andy-norman', C, 'founder')}>Andy Norman</a> and is built by Antek Automation on the
           Retell AI voice platform. Maren is the persona on the phone: an intake specialist, not a receptionist, trained on what a personal injury
           intake has to capture. This site and <a href={callmaren('/', C, 'brand')}>callmaren.com</a> describe the same service in the same words.
